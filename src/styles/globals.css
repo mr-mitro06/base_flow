@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+:root {
+  --sage: #87977a;
+  --sage-dark: #596b50;
+  --sage-light: #e8ede3;
+  --bg: #f7f8f4;
+  --surface: #ffffff;
+  --text: #252b25;
+  --text-muted: #858c82;
+  --success: #6d9b72;
+  --error: #d97979;
+  --border: #e6eae2;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family:
+      -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI",
+      Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg);
+    background-image: radial-gradient(
+      900px 420px at 82% -8%,
+      rgba(232, 237, 227, 0.72),
+      transparent 70%
+    );
+  }
+
+  code,
+  kbd,
+  .font-mono {
+    font-family:
+      "SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+      monospace;
+  }
+}
+
+@layer components {
+  .card-surface {
+    background-color: rgba(255, 255, 255, 0.92);
+    border: 1px solid var(--border);
+    border-radius: 1.5rem;
+    box-shadow:
+      0 12px 32px -22px rgba(37, 43, 37, 0.16),
+      0 1px 2px rgba(37, 43, 37, 0.03);
+    backdrop-filter: blur(12px);
+  }
+
+  .btn-primary {
+    background-color: var(--sage-dark);
+    color: #ffffff;
+    font-weight: 600;
+    border-radius: 1rem;
+    box-shadow: 0 6px 18px -10px rgba(89, 107, 80, 0.55);
+    transition:
+      background-color 160ms ease,
+      transform 120ms ease,
+      box-shadow 160ms ease;
+    cursor: pointer;
+  }
+
+  .btn-primary:hover:not(:disabled) {
+    background-color: #4d5d45;
+  }
+
+  .btn-primary:active:not(:disabled) {
+    transform: scale(0.985);
+  }
+
+  .btn-secondary {
+    background-color: #ffffff;
+    color: var(--sage-dark);
+    border: 1px solid var(--border);
+    font-weight: 600;
+    border-radius: 0.875rem;
+    transition:
+      background-color 150ms ease,
+      border-color 150ms ease;
+    cursor: pointer;
+  }
+
+  .btn-secondary:hover:not(:disabled) {
+    background-color: var(--sage-light);
+    border-color: rgba(135, 151, 122, 0.35);
+  }
+
+  .btn-ghost {
+    color: var(--text-muted);
+    font-weight: 500;
+    border-radius: 0.875rem;
+    transition:
+      background-color 150ms ease,
+      color 150ms ease;
+    cursor: pointer;
+  }
+
+  .btn-ghost:hover:not(:disabled) {
+    background-color: var(--sage-light);
+    color: var(--text);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

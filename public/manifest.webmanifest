@@ -1,0 +1,17 @@
+{
+  "name": "BASEFLOW — Number System Conversion Practice",
+  "short_name": "BASEFLOW",
+  "description": "Understand the numbers. Master the conversions.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F7F8F4",
+  "theme_color": "#87977A",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
