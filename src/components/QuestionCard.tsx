@@ -82,7 +82,7 @@ export function QuestionCard({
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, y: -8 }}
       transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
-      className="card-surface mx-auto w-full max-w-2xl p-6 sm:p-9"
+      className="card-surface mx-auto w-full max-w-2xl p-6 sm:p-7"
     >
       {/* Card Header */}
       <div className="flex flex-wrap items-center justify-between gap-3">
@@ -116,7 +116,7 @@ export function QuestionCard({
       </div>
 
       {/* Direction + Source Number */}
-      <div className="my-8 text-center sm:my-10">
+      <div className="my-6 text-center sm:my-7">
         <div className="inline-flex items-center gap-2 rounded-full bg-[#FFFFFF] px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[0.12em] text-[#1B5B0F]">
           <span>{fromInfo.label}</span>
           <ArrowRight className="h-3.5 w-3.5 text-[#6D9F62]" />

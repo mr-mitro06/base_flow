@@ -179,7 +179,7 @@ export function Practice({
       {/* Top Bar */}
       <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
         <div>
-          <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#CADBA5]">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-white/85">
             {headerTitle}
           </p>
           <p className="mt-1 text-sm text-white/90">{headerSubtitle}</p>

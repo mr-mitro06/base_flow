@@ -94,7 +94,7 @@ export function Sidebar() {
             {state.daily.completed} / {state.settings.dailyGoal}
           </span>
         </div>
-        <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-[#CADBA5]">
+        <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-[#CADBA5]/35">
           <div
             className="h-full rounded-full bg-[#6D9F62] transition-all duration-300"
             style={{ width: `${goalPct}%` }}

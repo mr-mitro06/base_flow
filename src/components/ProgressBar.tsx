@@ -35,7 +35,7 @@ export function ProgressBar({
       aria-valuemin={0}
       aria-valuemax={100}
       aria-label={label}
-      className={`w-full overflow-hidden rounded-full ${tone === 'light' ? 'bg-white/25' : 'bg-[#CADBA5]'} ${HEIGHT_CLASS[height]}`}
+      className={`w-full overflow-hidden rounded-full ${tone === 'light' ? 'bg-white/25' : 'bg-[#CADBA5]/35'} ${HEIGHT_CLASS[height]}`}
     >
       <motion.div
         className={`h-full rounded-full ${TONE_CLASS[tone]}`}

@@ -79,12 +79,12 @@ const BUTTERFLIES: readonly ButterflySpec[] = [
   {
     id: 'bf-1',
     size: 22,
-    startX: '18%',
-    startY: '22%',
+    startX: '4%',
+    startY: '34%',
     color: '#CADBA5',
     accent: '#FFFFFF',
-    dx: [0, 48, 86, 36, 0],
-    dy: [0, -34, -12, 22, 0],
+    dx: [0, 28, 44, 18, 0],
+    dy: [0, -28, -10, 22, 0],
     rotate: [14, 24, 8, -10, 14],
     duration: 24,
     flapDuration: 0.48,
@@ -135,12 +135,12 @@ const BUTTERFLIES: readonly ButterflySpec[] = [
   {
     id: 'bf-5',
     size: 18,
-    startX: '54%',
-    startY: '10%',
+    startX: '92%',
+    startY: '42%',
     color: '#FFFFFF',
     accent: '#98C584',
-    dx: [0, -30, 28, 54, 0],
-    dy: [0, 24, 42, 12, 0],
+    dx: [0, -28, -12, 16, 0],
+    dy: [0, -30, 18, 28, 0],
     rotate: [-8, 12, 20, -14, -8],
     duration: 30,
     flapDuration: 0.5,
@@ -215,10 +215,10 @@ export function AmbientAtmosphere() {
             left: orb.left,
             top: orb.top,
             background:
-              'radial-gradient(circle, rgba(248, 178, 210, 0.56) 0%, rgba(250, 206, 226, 0.24) 44%, transparent 72%)',
-            filter: 'blur(46px)',
+              'radial-gradient(circle, rgba(255, 168, 212, 0.58) 0%, rgba(255, 194, 226, 0.28) 44%, transparent 72%)',
+            filter: 'blur(52px)',
           }}
-          className="absolute rounded-full will-change-transform"
+          className="absolute rounded-full mix-blend-screen will-change-transform"
         />
       ))}
 

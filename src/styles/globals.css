@@ -34,9 +34,8 @@
     min-height: 100vh;
     background-color: #596b50;
     background-image:
-      radial-gradient(960px 540px at 82% -4%, rgba(202, 219, 165, 0.16), transparent 68%),
-      radial-gradient(760px 520px at 14% 98%, rgba(26, 66, 31, 0.2), transparent 70%);
-    background-attachment: fixed;
+      radial-gradient(960px 540px at 82% -4%, rgba(202, 219, 165, 0.14), transparent 68%),
+      radial-gradient(760px 520px at 14% 98%, rgba(26, 66, 31, 0.18), transparent 70%);
   }
 
   code,

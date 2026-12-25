@@ -68,7 +68,7 @@ export function Dashboard() {
           <h1 className="text-3xl font-semibold tracking-tight text-white sm:text-4xl">
             {getGreeting()}
           </h1>
-          <p className="mt-1.5 text-sm text-[#CADBA5] sm:text-base">
+          <p className="mt-1.5 text-sm text-white/85 sm:text-base">
             Ready to master number systems? Understand the numbers. Master the conversions.
           </p>
         </div>
@@ -131,7 +131,7 @@ export function Dashboard() {
 
       {/* Core Progress Metrics */}
       <section aria-label="Your progress">
-        <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#CADBA5]">
+        <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.14em] text-white/85">
           Your Progress
         </p>
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
@@ -166,7 +166,7 @@ export function Dashboard() {
       {/* Practice Modes */}
       <section aria-label="Practice modes">
         <div className="mb-3 flex items-center justify-between">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#CADBA5]">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-white/85">
             Practice Modes
           </p>
           <Link to="/custom" className="text-xs font-medium text-white/90 hover:text-white hover:underline">
