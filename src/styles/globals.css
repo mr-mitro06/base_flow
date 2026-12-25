@@ -2,13 +2,13 @@
 
 /* Cozy olive theme sampled strictly from the uploaded green swatches + crisp white glass cards */
 :root {
-  --olive: #668834;
-  --olive-deep: #587c25;
-  --olive-warm: #67842a;
+  --olive: #596b50;
+  --olive-deep: #4e5e46;
+  --olive-warm: #596b50;
   --sage: #6d9f62;
   --sage-dark: #1b5b0f;
   --sage-light: #cadba5;
-  --bg: #668834;
+  --bg: #596b50;
   --surface: #ffffff;
   --text: #1a421f;
   --text-muted: #48741f;
@@ -32,11 +32,10 @@
   body {
     margin: 0;
     min-height: 100vh;
-    background-color: #668834;
+    background-color: #596b50;
     background-image:
-      radial-gradient(960px 540px at 82% -4%, rgba(202, 219, 165, 0.34), transparent 68%),
-      radial-gradient(760px 520px at 14% 98%, rgba(26, 66, 31, 0.28), transparent 70%),
-      linear-gradient(155deg, #587c25 0%, #668834 48%, #67842a 100%);
+      radial-gradient(960px 540px at 82% -4%, rgba(202, 219, 165, 0.16), transparent 68%),
+      radial-gradient(760px 520px at 14% 98%, rgba(26, 66, 31, 0.2), transparent 70%);
     background-attachment: fixed;
   }
 

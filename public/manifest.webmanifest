@@ -4,8 +4,8 @@
   "description": "Understand the numbers. Master the conversions.",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#668834",
-  "theme_color": "#668834",
+  "background_color": "#596B50",
+  "theme_color": "#596B50",
   "icons": [
     {
       "src": "./favicon.svg",
