@@ -87,13 +87,13 @@ export function QuestionCard({
       {/* Card Header */}
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-3">
-          <span className="font-mono text-xs font-semibold uppercase tracking-[0.12em] text-[#858C82] tabular-nums">
+          <span className="font-mono text-xs font-semibold uppercase tracking-[0.12em] text-[#48741F] tabular-nums">
             Question {formattedIndex}
             {formattedTotal ? ` / ${formattedTotal}` : ''}
           </span>
           <DifficultyBadge difficulty={question.difficulty} />
           {question.isMistakeRetry && (
-            <span className="rounded-full bg-[#E8EDE3] px-2.5 py-0.5 text-[11px] font-medium text-[#596B50]">
+            <span className="rounded-full bg-[#CADBA5] px-2.5 py-0.5 text-[11px] font-medium text-[#1B5B0F]">
               Review Retry
             </span>
           )}
@@ -107,8 +107,8 @@ export function QuestionCard({
           aria-label={bookmarked ? 'Remove bookmark' : 'Bookmark question'}
           className={`flex h-9 w-9 items-center justify-center rounded-xl border transition ${
             bookmarked
-              ? 'border-[#87977A]/40 bg-[#E8EDE3] text-[#596B50]'
-              : 'border-[#E6EAE2] bg-white text-[#858C82] hover:border-[#87977A]/40 hover:text-[#596B50]'
+              ? 'border-[#6D9F62]/40 bg-[#CADBA5] text-[#1B5B0F]'
+              : 'border-[#C1D1A0] bg-white text-[#48741F] hover:border-[#6D9F62]/40 hover:text-[#1B5B0F]'
           }`}
         >
           <Bookmark className="h-4 w-4" fill={bookmarked ? 'currentColor' : 'none'} />
@@ -117,25 +117,25 @@ export function QuestionCard({
 
       {/* Direction + Source Number */}
       <div className="my-8 text-center sm:my-10">
-        <div className="inline-flex items-center gap-2 rounded-full bg-[#F7F8F4] px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[0.12em] text-[#596B50]">
+        <div className="inline-flex items-center gap-2 rounded-full bg-[#FFFFFF] px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[0.12em] text-[#1B5B0F]">
           <span>{fromInfo.label}</span>
-          <ArrowRight className="h-3.5 w-3.5 text-[#87977A]" />
+          <ArrowRight className="h-3.5 w-3.5 text-[#6D9F62]" />
           <span>{toInfo.label}</span>
         </div>
 
         <div
-          className="mt-6 select-all break-all font-mono text-3xl font-semibold tracking-tight text-[#252B25] sm:text-5xl"
+          className="mt-6 select-all break-all font-mono text-3xl font-semibold tracking-tight text-[#1A421F] sm:text-5xl"
           aria-label={`${question.source} in base ${question.from}`}
         >
-          <span className="text-[#858C82]/60">(</span>
+          <span className="text-[#48741F]/60">(</span>
           <span>{displaySource}</span>
-          <span className="text-[#858C82]/60">)</span>
-          <sub className="ml-0.5 text-xl font-medium text-[#596B50] sm:text-2xl">
+          <span className="text-[#48741F]/60">)</span>
+          <sub className="ml-0.5 text-xl font-medium text-[#1B5B0F] sm:text-2xl">
             {question.from}
           </sub>
         </div>
 
-        <p className="mt-4 text-sm text-[#858C82] sm:text-base">{question.prompt}</p>
+        <p className="mt-4 text-sm text-[#48741F] sm:text-base">{question.prompt}</p>
       </div>
 
       {/* Answer Input */}
@@ -163,10 +163,10 @@ export function QuestionCard({
             role="status"
             className={`mt-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl border px-4 py-3 text-sm ${
               phase === 'correct'
-                ? 'border-[#6D9B72]/30 bg-[#6D9B72]/10 text-[#3F6B44]'
+                ? 'border-[#63955A]/30 bg-[#63955A]/10 text-[#1B5115]'
                 : phase === 'wrong_retry'
-                  ? 'border-[#D97979]/30 bg-[#D97979]/10 text-[#9B4747]'
-                  : 'border-[#E6EAE2] bg-[#F7F8F4] text-[#252B25]'
+                  ? 'border-[#587C25]/30 bg-[#587C25]/10 text-[#1A421F]'
+                  : 'border-[#C1D1A0] bg-[#FFFFFF] text-[#1A421F]'
             }`}
           >
             <div className="flex items-center gap-2.5">
@@ -175,13 +175,13 @@ export function QuestionCard({
                   initial={{ scale: 0.5, opacity: 0 }}
                   animate={{ scale: 1, opacity: 1 }}
                   transition={{ type: 'spring', stiffness: 420, damping: 20 }}
-                  className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#6D9B72] text-white"
+                  className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#63955A] text-white"
                 >
                   <Check className="h-3.5 w-3.5" strokeWidth={2.75} />
                 </motion.span>
               )}
               {phase === 'wrong_retry' && (
-                <XCircle className="h-5 w-5 shrink-0 text-[#D97979]" />
+                <XCircle className="h-5 w-5 shrink-0 text-[#587C25]" />
               )}
               <div>
                 <p className="font-medium">{feedbackMessage}</p>
@@ -191,7 +191,7 @@ export function QuestionCard({
                   </p>
                 )}
                 {(phase === 'revealed' || phase === 'skipped') && (
-                  <p className="mt-1 font-mono text-sm font-semibold text-[#596B50]">
+                  <p className="mt-1 font-mono text-sm font-semibold text-[#1B5B0F]">
                     Correct answer: ({formatGroupedSource(question.answer, question.to)})
                     <sub>{question.to}</sub>
                   </p>
@@ -203,7 +203,7 @@ export function QuestionCard({
               <button
                 type="button"
                 onClick={onOpenExplanation}
-                className="inline-flex items-center gap-1.5 rounded-xl border border-[#E6EAE2] bg-white px-3 py-1.5 text-xs font-semibold text-[#596B50] transition hover:bg-[#E8EDE3]"
+                className="inline-flex items-center gap-1.5 rounded-xl border border-[#C1D1A0] bg-white px-3 py-1.5 text-xs font-semibold text-[#1B5B0F] transition hover:bg-[#CADBA5]"
               >
                 <BookOpen className="h-3.5 w-3.5" />
                 Explanation
@@ -223,8 +223,8 @@ export function QuestionCard({
             transition={{ duration: 0.2 }}
             className="overflow-hidden"
           >
-            <div className="mt-4 flex items-start gap-2.5 rounded-2xl border border-[#87977A]/25 bg-[#E8EDE3]/60 px-4 py-3 text-sm text-[#3E4B37]">
-              <Lightbulb className="mt-0.5 h-4 w-4 shrink-0 text-[#596B50]" />
+            <div className="mt-4 flex items-start gap-2.5 rounded-2xl border border-[#6D9F62]/25 bg-[#CADBA5]/60 px-4 py-3 text-sm text-[#1A4C19]">
+              <Lightbulb className="mt-0.5 h-4 w-4 shrink-0 text-[#1B5B0F]" />
               <div>
                 <span className="font-semibold">Hint {hintLevel}: </span>
                 <span>{hintText}</span>
@@ -266,12 +266,12 @@ export function QuestionCard({
               type="button"
               onClick={onHint}
               disabled={hintLevel >= 2}
-              className="inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 font-medium text-[#596B50] transition hover:bg-[#E8EDE3] disabled:opacity-45"
+              className="inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 font-medium text-[#1B5B0F] transition hover:bg-[#CADBA5] disabled:opacity-45"
             >
               <Lightbulb className="h-4 w-4" />
               {hintLevel === 0 ? 'Hint' : hintLevel === 1 ? 'Another Hint' : 'Hint Shown'}
             </button>
-            <span className="text-[#E6EAE2]" aria-hidden="true">
+            <span className="text-[#C1D1A0]" aria-hidden="true">
               |
             </span>
             {phase === 'wrong_retry' && (
@@ -279,12 +279,12 @@ export function QuestionCard({
                 <button
                   type="button"
                   onClick={onReveal}
-                  className="inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 font-medium text-[#858C82] transition hover:bg-[#E8EDE3] hover:text-[#252B25]"
+                  className="inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 font-medium text-[#48741F] transition hover:bg-[#CADBA5] hover:text-[#1A421F]"
                 >
                   <Eye className="h-4 w-4" />
                   Reveal Answer
                 </button>
-                <span className="text-[#E6EAE2]" aria-hidden="true">
+                <span className="text-[#C1D1A0]" aria-hidden="true">
                   |
                 </span>
               </>
@@ -292,7 +292,7 @@ export function QuestionCard({
             <button
               type="button"
               onClick={onSkip}
-              className="inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 font-medium text-[#858C82] transition hover:bg-[#E8EDE3] hover:text-[#252B25]"
+              className="inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 font-medium text-[#48741F] transition hover:bg-[#CADBA5] hover:text-[#1A421F]"
             >
               <SkipForward className="h-4 w-4" />
               Skip
@@ -302,9 +302,9 @@ export function QuestionCard({
       </div>
 
       {/* Subtle Keyboard Hint */}
-      <p className="mt-5 text-center text-[11px] text-[#858C82]/85">
+      <p className="mt-5 text-center text-[11px] text-[#48741F]/85">
         Paper &amp; pen ready — no calculator. Press{' '}
-        <kbd className="rounded border border-[#E6EAE2] bg-[#F7F8F4] px-1.5 py-0.5 font-mono text-[10px] text-[#596B50]">
+        <kbd className="rounded border border-[#C1D1A0] bg-[#FFFFFF] px-1.5 py-0.5 font-mono text-[10px] text-[#1B5B0F]">
           Enter
         </kbd>{' '}
         to check
@@ -312,7 +312,7 @@ export function QuestionCard({
           <>
             {' '}
             or{' '}
-            <kbd className="rounded border border-[#E6EAE2] bg-[#F7F8F4] px-1.5 py-0.5 font-mono text-[10px] text-[#596B50]">
+            <kbd className="rounded border border-[#C1D1A0] bg-[#FFFFFF] px-1.5 py-0.5 font-mono text-[10px] text-[#1B5B0F]">
               Space
             </kbd>{' '}
             for next.

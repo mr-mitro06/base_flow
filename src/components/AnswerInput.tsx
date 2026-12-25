@@ -37,10 +37,10 @@ export function AnswerInput({
 
   const borderClass =
     status === 'correct'
-      ? 'border-[#6D9B72] bg-[#6D9B72]/5 ring-2 ring-[#6D9B72]/15'
+      ? 'border-[#63955A] bg-[#63955A]/5 ring-2 ring-[#63955A]/15'
       : status === 'error' || errorMessage
-        ? 'border-[#D97979] bg-[#D97979]/5 ring-2 ring-[#D97979]/15'
-        : 'border-[#E6EAE2] bg-white focus-within:border-[#87977A] focus-within:ring-4 focus-within:ring-[#87977A]/15';
+        ? 'border-[#587C25] bg-[#587C25]/5 ring-2 ring-[#587C25]/15'
+        : 'border-[#C1D1A0] bg-white focus-within:border-[#6D9F62] focus-within:ring-4 focus-within:ring-[#6D9F62]/15';
 
   return (
     <div className="w-full">
@@ -72,7 +72,7 @@ export function AnswerInput({
           autoComplete="off"
           autoCorrect="off"
           spellCheck={false}
-          className="w-full bg-transparent pr-14 font-mono text-xl font-medium tracking-wider text-[#252B25] placeholder:font-sans placeholder:text-base placeholder:font-normal placeholder:tracking-normal placeholder:text-[#858C82]/75 focus:outline-none disabled:cursor-not-allowed disabled:opacity-75 sm:text-2xl"
+          className="w-full bg-transparent pr-14 font-mono text-xl font-medium tracking-wider text-[#1A421F] placeholder:font-sans placeholder:text-base placeholder:font-normal placeholder:tracking-normal placeholder:text-[#48741F]/75 focus:outline-none disabled:cursor-not-allowed disabled:opacity-75 sm:text-2xl"
         />
         {value && !disabled && (
           <button
@@ -82,14 +82,14 @@ export function AnswerInput({
               inputRef.current?.focus();
             }}
             aria-label="Clear answer"
-            className="absolute right-12 flex h-7 w-7 items-center justify-center rounded-full text-[#858C82] transition hover:bg-[#E8EDE3] hover:text-[#252B25]"
+            className="absolute right-12 flex h-7 w-7 items-center justify-center rounded-full text-[#48741F] transition hover:bg-[#CADBA5] hover:text-[#1A421F]"
           >
             <X className="h-4 w-4" />
           </button>
         )}
         <span
           aria-hidden="true"
-          className="pointer-events-none select-none rounded-lg bg-[#E8EDE3] px-2 py-0.5 font-mono text-xs font-semibold text-[#596B50]"
+          className="pointer-events-none select-none rounded-lg bg-[#CADBA5] px-2 py-0.5 font-mono text-xs font-semibold text-[#1B5B0F]"
         >
           {info.shortLabel}
         </span>
@@ -97,12 +97,12 @@ export function AnswerInput({
 
       <div className="mt-2 flex items-center justify-between gap-3 px-1 text-xs">
         {errorMessage ? (
-          <span className="font-medium text-[#C25E5E]" role="alert">
+          <span className="font-medium text-[#1A421F]" role="alert">
             {errorMessage}
           </span>
         ) : (
-          <span className="text-[#858C82]">
-            Allowed digits: <span className="font-mono text-[#596B50]">{info.digits}</span>
+          <span className="text-[#48741F]">
+            Allowed digits: <span className="font-mono text-[#1B5B0F]">{info.digits}</span>
             {targetBase === 16 ? ' (case-insensitive)' : ''}
             {targetBase !== 10 ? ' · spaces ignored' : ''}
           </span>

@@ -32,36 +32,36 @@ export function Challenge() {
       className="mx-auto max-w-2xl py-4"
     >
       <div className="card-surface p-7 text-center sm:p-11">
-        <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-[#E8EDE3] text-[#596B50]">
+        <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-[#CADBA5] text-[#1B5B0F]">
           <Timer className="h-7 w-7" strokeWidth={1.85} />
         </div>
 
-        <p className="mt-5 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#858C82]">
+        <p className="mt-5 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#48741F]">
           Timed Session
         </p>
-        <h1 className="mt-1.5 text-3xl font-semibold tracking-tight text-[#252B25]">
+        <h1 className="mt-1.5 text-3xl font-semibold tracking-tight text-[#1A421F]">
           Challenge Mode
         </h1>
-        <p className="mx-auto mt-2.5 max-w-md text-sm leading-relaxed text-[#858C82]">
+        <p className="mx-auto mt-2.5 max-w-md text-sm leading-relaxed text-[#48741F]">
           Solve 20 randomized number-system conversions before the 10-minute timer reaches zero.
           Keep paper and pen ready — accuracy and completion both shape your final score.
         </p>
 
         <div className="mt-8 grid grid-cols-3 gap-3 text-left">
-          <div className="rounded-2xl border border-[#E6EAE2] bg-[#F7F8F4] p-4">
-            <Zap className="h-4 w-4 text-[#596B50]" />
-            <div className="mt-2 font-mono text-lg font-semibold text-[#252B25]">20</div>
-            <div className="text-xs text-[#858C82]">Questions</div>
+          <div className="rounded-2xl border border-[#C1D1A0] bg-[#FFFFFF] p-4">
+            <Zap className="h-4 w-4 text-[#1B5B0F]" />
+            <div className="mt-2 font-mono text-lg font-semibold text-[#1A421F]">20</div>
+            <div className="text-xs text-[#48741F]">Questions</div>
           </div>
-          <div className="rounded-2xl border border-[#E6EAE2] bg-[#F7F8F4] p-4">
-            <Timer className="h-4 w-4 text-[#596B50]" />
-            <div className="mt-2 font-mono text-lg font-semibold text-[#252B25]">10:00</div>
-            <div className="text-xs text-[#858C82]">Time limit</div>
+          <div className="rounded-2xl border border-[#C1D1A0] bg-[#FFFFFF] p-4">
+            <Timer className="h-4 w-4 text-[#1B5B0F]" />
+            <div className="mt-2 font-mono text-lg font-semibold text-[#1A421F]">10:00</div>
+            <div className="text-xs text-[#48741F]">Time limit</div>
           </div>
-          <div className="rounded-2xl border border-[#E6EAE2] bg-[#F7F8F4] p-4">
-            <ShieldCheck className="h-4 w-4 text-[#596B50]" />
-            <div className="mt-2 font-mono text-lg font-semibold text-[#252B25]">12</div>
-            <div className="text-xs text-[#858C82]">Directions</div>
+          <div className="rounded-2xl border border-[#C1D1A0] bg-[#FFFFFF] p-4">
+            <ShieldCheck className="h-4 w-4 text-[#1B5B0F]" />
+            <div className="mt-2 font-mono text-lg font-semibold text-[#1A421F]">12</div>
+            <div className="text-xs text-[#48741F]">Directions</div>
           </div>
         </div>
 

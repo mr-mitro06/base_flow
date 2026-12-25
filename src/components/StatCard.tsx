@@ -68,15 +68,15 @@ export function StatCard({
       className="card-surface flex flex-col justify-between p-5"
     >
       <div className="flex items-center justify-between gap-3">
-        <span className="text-xs font-medium uppercase tracking-[0.08em] text-[#858C82]">
+        <span className="text-xs font-medium uppercase tracking-[0.08em] text-[#48741F]">
           {label}
         </span>
         {Icon && (
           <span
             className={`flex h-8 w-8 items-center justify-center rounded-xl ${
               tone === 'success'
-                ? 'bg-[#6D9B72]/12 text-[#6D9B72]'
-                : 'bg-[#E8EDE3] text-[#596B50]'
+                ? 'bg-[#63955A]/12 text-[#63955A]'
+                : 'bg-[#CADBA5] text-[#1B5B0F]'
             }`}
           >
             <Icon className="h-4 w-4" strokeWidth={1.85} />
@@ -84,12 +84,12 @@ export function StatCard({
         )}
       </div>
       <div className="mt-3 flex items-baseline gap-1">
-        <span className="font-mono text-3xl font-semibold tracking-tight text-[#252B25] tabular-nums">
+        <span className="font-mono text-3xl font-semibold tracking-tight text-[#1A421F] tabular-nums">
           {animated}
           {suffix}
         </span>
       </div>
-      {hint && <p className="mt-1.5 text-xs text-[#858C82]">{hint}</p>}
+      {hint && <p className="mt-1.5 text-xs text-[#48741F]">{hint}</p>}
     </motion.div>
   );
 }

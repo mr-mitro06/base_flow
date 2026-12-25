@@ -5,7 +5,7 @@ import { NAV_ITEMS, type NavItem } from './navItems.ts';
 function NavSection({ title, items }: { title: string; items: readonly NavItem[] }) {
   return (
     <div className="space-y-1">
-      <p className="px-3 pb-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#858C82]">
+      <p className="px-3 pb-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#48741F]">
         {title}
       </p>
       {items.map(({ to, label, icon: Icon, end }) => (
@@ -16,8 +16,8 @@ function NavSection({ title, items }: { title: string; items: readonly NavItem[]
           className={({ isActive }) =>
             `flex items-center gap-3 rounded-xl px-3 py-2 text-[13.5px] font-medium transition-all duration-150 ${
               isActive
-                ? 'bg-[#E8EDE3] text-[#252B25] shadow-[inset_0_0_0_1px_rgba(135,151,122,0.22)]'
-                : 'text-[#666E63] hover:bg-[#F7F8F4] hover:text-[#252B25]'
+                ? 'bg-[#CADBA5]/60 text-[#1A421F] shadow-[inset_0_0_0_1px_rgba(109,159,98,0.28)]'
+                : 'text-[#3B6A1C] hover:bg-[#CADBA5]/28 hover:text-[#1A421F]'
             }`
           }
         >
@@ -25,7 +25,7 @@ function NavSection({ title, items }: { title: string; items: readonly NavItem[]
             <>
               <Icon
                 className={`h-[17px] w-[17px] shrink-0 ${
-                  isActive ? 'text-[#596B50]' : 'text-[#858C82]'
+                  isActive ? 'text-[#1B5B0F]' : 'text-[#48741F]'
                 }`}
                 strokeWidth={isActive ? 2.1 : 1.75}
               />
@@ -49,10 +49,10 @@ export function BrandMark() {
         height={32}
       />
       <div className="leading-tight">
-        <div className="text-[15px] font-semibold tracking-[0.04em] text-[#252B25]">
+        <div className="text-[15px] font-semibold tracking-[0.04em] text-[#1A421F]">
           BASEFLOW
         </div>
-        <div className="text-[10px] font-medium text-[#858C82]">Base conversion studio</div>
+        <div className="text-[10px] font-medium text-[#48741F]">Base conversion studio</div>
       </div>
     </div>
   );
@@ -66,7 +66,7 @@ export function Sidebar() {
   );
 
   return (
-    <aside className="hidden w-[248px] shrink-0 border-r border-[#E6EAE2] bg-white/75 backdrop-blur-xl lg:block">
+    <aside className="relative z-10 hidden w-[248px] shrink-0 border-r border-[#C1D1A0]/55 bg-white/86 backdrop-blur-xl lg:block">
       <div className="sticky top-0 flex h-screen flex-col px-4 py-6">
         <div className="px-2 pb-6">
           <BrandMark />
@@ -87,20 +87,20 @@ export function Sidebar() {
         />
       </nav>
 
-      <div className="mt-4 rounded-2xl border border-[#E6EAE2] bg-[#F7F8F4]/90 p-3.5">
+      <div className="mt-4 rounded-2xl border border-[#C1D1A0]/80 bg-[#CADBA5]/22 p-3.5">
         <div className="flex items-center justify-between text-xs">
-          <span className="font-medium text-[#596B50]">Daily goal</span>
-          <span className="font-mono text-[11px] text-[#858C82] tabular-nums">
+          <span className="font-medium text-[#1B5B0F]">Daily goal</span>
+          <span className="font-mono text-[11px] text-[#48741F] tabular-nums">
             {state.daily.completed} / {state.settings.dailyGoal}
           </span>
         </div>
-        <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-[#E8EDE3]">
+        <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-[#CADBA5]">
           <div
-            className="h-full rounded-full bg-[#87977A] transition-all duration-300"
+            className="h-full rounded-full bg-[#6D9F62] transition-all duration-300"
             style={{ width: `${goalPct}%` }}
           />
         </div>
-        <p className="mt-2 text-[11px] text-[#858C82]">
+        <p className="mt-2 text-[11px] text-[#48741F]">
           {state.settings.adaptiveEnabled ? 'Adaptive practice on' : 'Random practice mode'}
         </p>
       </div>

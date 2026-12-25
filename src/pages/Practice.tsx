@@ -179,10 +179,10 @@ export function Practice({
       {/* Top Bar */}
       <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
         <div>
-          <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#858C82]">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#CADBA5]">
             {headerTitle}
           </p>
-          <p className="mt-1 text-sm text-[#858C82]">{headerSubtitle}</p>
+          <p className="mt-1 text-sm text-white/90">{headerSubtitle}</p>
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
@@ -190,8 +190,8 @@ export function Practice({
             <div
               className={`inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 font-mono text-xs font-semibold tabular-nums ${
                 remainingSec <= 60
-                  ? 'border-[#D97979]/40 bg-[#D97979]/10 text-[#A44A4A]'
-                  : 'border-[#E6EAE2] bg-white text-[#252B25]'
+                  ? 'border-[#587C25]/40 bg-[#587C25]/10 text-[#2A6314]'
+                  : 'border-[#C1D1A0] bg-white text-[#1A421F]'
               }`}
               aria-live="polite"
             >
@@ -207,8 +207,8 @@ export function Practice({
               aria-pressed={session.config.adaptive}
               className={`inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-medium transition ${
                 session.config.adaptive
-                  ? 'border-[#87977A]/35 bg-[#E8EDE3] text-[#596B50]'
-                  : 'border-[#E6EAE2] bg-white text-[#858C82] hover:text-[#252B25]'
+                  ? 'border-[#6D9F62]/35 bg-[#CADBA5] text-[#1B5B0F]'
+                  : 'border-[#C1D1A0] bg-white text-[#48741F] hover:text-[#1A421F]'
               }`}
             >
               <Sparkles className="h-3.5 w-3.5" />
@@ -220,7 +220,7 @@ export function Practice({
             type="button"
             onClick={() => restartSession(effectiveConfig)}
             title="Start a fresh session"
-            className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-[#E6EAE2] bg-white text-[#858C82] transition hover:bg-[#E8EDE3] hover:text-[#596B50]"
+            className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-[#C1D1A0] bg-white text-[#48741F] transition hover:bg-[#CADBA5] hover:text-[#1B5B0F]"
             aria-label="Restart session"
           >
             <RotateCcw className="h-3.5 w-3.5" />
@@ -231,7 +231,7 @@ export function Practice({
               <button
                 type="button"
                 onClick={finishSession}
-                className="inline-flex items-center gap-1.5 rounded-full border border-[#E6EAE2] bg-white px-3.5 py-1.5 text-xs font-medium text-[#596B50] transition hover:bg-[#E8EDE3]"
+                className="inline-flex items-center gap-1.5 rounded-full border border-[#C1D1A0] bg-white px-3.5 py-1.5 text-xs font-medium text-[#1B5B0F] transition hover:bg-[#CADBA5]"
               >
                 <Flag className="h-3.5 w-3.5" />
                 Finish
@@ -242,10 +242,10 @@ export function Practice({
 
       {/* Session Progress & Live Counters */}
       <div className="mx-auto flex w-full max-w-2xl flex-col gap-2">
-        <div className="flex items-center justify-between text-xs text-[#858C82]">
-          <div className="flex items-center gap-4 font-mono tabular-nums">
-            <span className="text-[#4E7A53]">✓ {session.correctCount}</span>
-            <span className="text-[#A44A4A]">× {session.incorrectCount}</span>
+        <div className="flex items-center justify-between text-xs text-white/90">
+          <div className="flex items-center gap-4 font-mono font-semibold tabular-nums">
+            <span className="text-[#CADBA5]">✓ {session.correctCount}</span>
+            <span className="text-white/90">× {session.incorrectCount}</span>
             {session.skippedCount > 0 && <span>↷ {session.skippedCount}</span>}
           </div>
           {totalQ ? (
@@ -259,7 +259,7 @@ export function Practice({
         {totalQ && (
           <ProgressBar
             value={sessionProgressPct}
-            tone="sage"
+            tone="light"
             height="sm"
             label="Session progress"
           />

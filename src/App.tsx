@@ -1,6 +1,7 @@
 import { AnimatePresence, MotionConfig, motion } from 'framer-motion';
 import { Heart } from 'lucide-react';
 import { HashRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
+import { AmbientAtmosphere } from './components/AmbientAtmosphere.tsx';
 import { Navbar } from './components/Navbar.tsx';
 import { Sidebar } from './components/Sidebar.tsx';
 import { ProgressProvider } from './hooks/useProgress.tsx';
@@ -81,11 +82,11 @@ function Footer() {
       <motion.div
         whileHover={{ y: -1 }}
         transition={{ type: 'spring', stiffness: 360, damping: 24 }}
-        className="group inline-flex items-center gap-1.5 rounded-full border border-transparent px-3.5 py-1.5 text-xs tracking-wide text-[#858C82] transition-all duration-300 hover:border-[#E6EAE2] hover:bg-white/75 hover:text-[#596B50] hover:shadow-xs"
+        className="group inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-xs tracking-wide text-white/90 backdrop-blur-sm transition-all duration-300 hover:border-[#CADBA5]/70 hover:bg-white/20 hover:text-white hover:shadow-[0_0_24px_-2px_rgba(248,178,210,0.6)]"
       >
         <span className="transition-colors duration-300">created with care &amp;</span>
         <motion.span
-          className="inline-flex items-center text-[#87977A] transition-colors duration-300 group-hover:text-[#596B50]"
+          className="inline-flex items-center text-[#CADBA5] drop-shadow-[0_0_8px_rgba(248,178,210,0.7)] transition-colors duration-300 group-hover:text-white"
           animate={{ scale: [1, 1.14, 1, 1.08, 1] }}
           transition={{ duration: 2.6, repeat: Infinity, repeatDelay: 2.4, ease: 'easeInOut' }}
           whileHover={{ scale: 1.25 }}
@@ -104,9 +105,10 @@ export function App() {
     <MotionConfig reducedMotion="user">
       <ProgressProvider>
         <HashRouter>
-          <div className="flex min-h-screen flex-col bg-[#F7F8F4] text-[#252B25] lg:flex-row">
+          <div className="relative flex min-h-screen flex-col text-[#1A421F] lg:flex-row">
+            <AmbientAtmosphere />
             <Sidebar />
-            <div className="flex min-h-screen min-w-0 flex-1 flex-col">
+            <div className="relative z-10 flex min-h-screen min-w-0 flex-1 flex-col">
               <Navbar />
               <AppRoutes />
               <Footer />

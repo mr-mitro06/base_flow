@@ -1,21 +1,26 @@
 @import "tailwindcss";
 
+/* Cozy olive theme sampled strictly from the uploaded green swatches + crisp white glass cards */
 :root {
-  --sage: #87977a;
-  --sage-dark: #596b50;
-  --sage-light: #e8ede3;
-  --bg: #f7f8f4;
+  --olive: #668834;
+  --olive-deep: #587c25;
+  --olive-warm: #67842a;
+  --sage: #6d9f62;
+  --sage-dark: #1b5b0f;
+  --sage-light: #cadba5;
+  --bg: #668834;
   --surface: #ffffff;
-  --text: #252b25;
-  --text-muted: #858c82;
-  --success: #6d9b72;
-  --error: #d97979;
-  --border: #e6eae2;
+  --text: #1a421f;
+  --text-muted: #48741f;
+  --success: #63955a;
+  --error: #587c25;
+  --border: #c1d1a0;
+  --pink-glow: rgba(248, 178, 210, 0.42);
 }
 
 @layer base {
   html {
-    background-color: var(--bg);
+    background-color: var(--olive);
     color: var(--text);
     font-family:
       -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI",
@@ -27,12 +32,12 @@
   body {
     margin: 0;
     min-height: 100vh;
-    background-color: var(--bg);
-    background-image: radial-gradient(
-      900px 420px at 82% -8%,
-      rgba(232, 237, 227, 0.72),
-      transparent 70%
-    );
+    background-color: #668834;
+    background-image:
+      radial-gradient(960px 540px at 82% -4%, rgba(202, 219, 165, 0.34), transparent 68%),
+      radial-gradient(760px 520px at 14% 98%, rgba(26, 66, 31, 0.28), transparent 70%),
+      linear-gradient(155deg, #587c25 0%, #668834 48%, #67842a 100%);
+    background-attachment: fixed;
   }
 
   code,
@@ -44,32 +49,76 @@
   }
 }
 
+@keyframes butterfly-flap-left {
+  0%,
+  100% {
+    transform: scaleX(1);
+  }
+  50% {
+    transform: scaleX(0.32);
+  }
+}
+
+@keyframes butterfly-flap-right {
+  0%,
+  100% {
+    transform: scaleX(1);
+  }
+  50% {
+    transform: scaleX(0.32);
+  }
+}
+
+.butterfly-wing-left {
+  animation: butterfly-flap-left var(--flap-duration, 0.46s) ease-in-out infinite;
+}
+
+.butterfly-wing-right {
+  animation: butterfly-flap-right var(--flap-duration, 0.46s) ease-in-out infinite;
+}
+
 @layer components {
   .card-surface {
-    background-color: rgba(255, 255, 255, 0.92);
-    border: 1px solid var(--border);
+    background-color: rgba(255, 255, 255, 0.91);
+    border: 1px solid rgba(202, 219, 165, 0.65);
     border-radius: 1.5rem;
     box-shadow:
-      0 12px 32px -22px rgba(37, 43, 37, 0.16),
-      0 1px 2px rgba(37, 43, 37, 0.03);
-    backdrop-filter: blur(12px);
+      0 18px 40px -22px rgba(26, 66, 31, 0.34),
+      0 1px 2px rgba(26, 66, 31, 0.08);
+    backdrop-filter: blur(16px);
+    transition:
+      border-color 220ms ease,
+      box-shadow 260ms ease,
+      transform 200ms ease;
+  }
+
+  .card-surface:hover {
+    border-color: rgba(255, 255, 255, 0.9);
+    box-shadow:
+      0 20px 44px -20px rgba(26, 66, 31, 0.36),
+      0 0 32px -8px var(--pink-glow);
   }
 
   .btn-primary {
-    background-color: var(--sage-dark);
+    background-color: #1b5b0f;
     color: #ffffff;
     font-weight: 600;
     border-radius: 1rem;
-    box-shadow: 0 6px 18px -10px rgba(89, 107, 80, 0.55);
+    box-shadow:
+      0 8px 20px -10px rgba(26, 66, 31, 0.55),
+      0 0 0 0 rgba(248, 178, 210, 0);
     transition:
       background-color 160ms ease,
       transform 120ms ease,
-      box-shadow 160ms ease;
+      box-shadow 240ms ease;
     cursor: pointer;
   }
 
   .btn-primary:hover:not(:disabled) {
-    background-color: #4d5d45;
+    background-color: #1a4720;
+    box-shadow:
+      0 10px 24px -10px rgba(26, 66, 31, 0.62),
+      0 0 24px -4px rgba(248, 178, 210, 0.52);
   }
 
   .btn-primary:active:not(:disabled) {
@@ -78,23 +127,25 @@
 
   .btn-secondary {
     background-color: #ffffff;
-    color: var(--sage-dark);
-    border: 1px solid var(--border);
+    color: #1b5b0f;
+    border: 1px solid #c1d1a0;
     font-weight: 600;
     border-radius: 0.875rem;
     transition:
-      background-color 150ms ease,
-      border-color 150ms ease;
+      background-color 160ms ease,
+      border-color 160ms ease,
+      box-shadow 220ms ease;
     cursor: pointer;
   }
 
   .btn-secondary:hover:not(:disabled) {
-    background-color: var(--sage-light);
-    border-color: rgba(135, 151, 122, 0.35);
+    background-color: rgba(202, 219, 165, 0.38);
+    border-color: #78a86c;
+    box-shadow: 0 0 18px -6px rgba(248, 178, 210, 0.45);
   }
 
   .btn-ghost {
-    color: var(--text-muted);
+    color: #48741f;
     font-weight: 500;
     border-radius: 0.875rem;
     transition:
@@ -104,12 +155,16 @@
   }
 
   .btn-ghost:hover:not(:disabled) {
-    background-color: var(--sage-light);
-    color: var(--text);
+    background-color: rgba(202, 219, 165, 0.38);
+    color: #1a421f;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .ambient-layer {
+    display: none;
+  }
+
   *,
   *::before,
   *::after {

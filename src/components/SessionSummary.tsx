@@ -30,14 +30,14 @@ export function SessionSummary({ session, title, onRestart }: SessionSummaryProp
       transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
       className="card-surface mx-auto max-w-xl p-7 text-center sm:p-10"
     >
-      <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-[#E8EDE3] text-[#596B50]">
+      <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-[#CADBA5] text-[#1B5B0F]">
         <Award className="h-7 w-7" strokeWidth={1.8} />
       </div>
 
-      <h2 className="mt-5 text-2xl font-semibold tracking-tight text-[#252B25]">
+      <h2 className="mt-5 text-2xl font-semibold tracking-tight text-[#1A421F]">
         {title ?? 'Session Complete'}
       </h2>
-      <p className="mt-1.5 text-sm text-[#858C82]">
+      <p className="mt-1.5 text-sm text-[#48741F]">
         {accuracy >= 85
           ? 'Strong fluency — keep the momentum steady.'
           : accuracy >= 60
@@ -46,30 +46,30 @@ export function SessionSummary({ session, title, onRestart }: SessionSummaryProp
       </p>
 
       <div className="mt-7 grid grid-cols-3 gap-3">
-        <div className="rounded-2xl border border-[#E6EAE2] bg-[#F7F8F4] p-4">
-          <div className="font-mono text-2xl font-semibold text-[#252B25] tabular-nums">
+        <div className="rounded-2xl border border-[#C1D1A0] bg-[#FFFFFF] p-4">
+          <div className="font-mono text-2xl font-semibold text-[#1A421F] tabular-nums">
             {session.correctCount}
           </div>
-          <div className="mt-1 text-xs text-[#858C82]">Correct</div>
+          <div className="mt-1 text-xs text-[#48741F]">Correct</div>
         </div>
-        <div className="rounded-2xl border border-[#E6EAE2] bg-[#F7F8F4] p-4">
-          <div className="font-mono text-2xl font-semibold text-[#252B25] tabular-nums">
+        <div className="rounded-2xl border border-[#C1D1A0] bg-[#FFFFFF] p-4">
+          <div className="font-mono text-2xl font-semibold text-[#1A421F] tabular-nums">
             {accuracy}%
           </div>
-          <div className="mt-1 text-xs text-[#858C82]">Accuracy</div>
+          <div className="mt-1 text-xs text-[#48741F]">Accuracy</div>
         </div>
-        <div className="rounded-2xl border border-[#E6EAE2] bg-[#F7F8F4] p-4">
-          <div className="font-mono text-2xl font-semibold text-[#252B25] tabular-nums">
+        <div className="rounded-2xl border border-[#C1D1A0] bg-[#FFFFFF] p-4">
+          <div className="font-mono text-2xl font-semibold text-[#1A421F] tabular-nums">
             {formatDuration(elapsedMs)}
           </div>
-          <div className="mt-1 text-xs text-[#858C82]">Time</div>
+          <div className="mt-1 text-xs text-[#48741F]">Time</div>
         </div>
       </div>
 
       <div className="mt-6 space-y-2 text-left">
-        <div className="flex items-center justify-between text-xs text-[#858C82]">
+        <div className="flex items-center justify-between text-xs text-[#48741F]">
           <span>{challengeScore !== null ? 'Challenge Score' : 'Session Accuracy'}</span>
-          <span className="font-mono font-semibold text-[#596B50]">
+          <span className="font-mono font-semibold text-[#1B5B0F]">
             {challengeScore !== null ? `${challengeScore} / 100` : `${accuracy}%`}
           </span>
         </div>
@@ -78,7 +78,7 @@ export function SessionSummary({ session, title, onRestart }: SessionSummaryProp
           tone={accuracy >= 70 ? 'success' : 'sage'}
           height="md"
         />
-        <p className="pt-1 text-xs text-[#858C82]">
+        <p className="pt-1 text-xs text-[#48741F]">
           {answered} attempted
           {goalTotal ? ` (${Math.min(100, completionPct)}% of ${goalTotal})` : ''} ·{' '}
           {session.incorrectCount} missed · {session.skippedCount} skipped

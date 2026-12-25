@@ -74,27 +74,27 @@ export function CustomPractice() {
       className="mx-auto w-full max-w-3xl space-y-6"
     >
       <div>
-        <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#858C82]">
+        <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#CADBA5]">
           Tailored Session
         </p>
-        <h1 className="mt-1 text-3xl font-semibold tracking-tight text-[#252B25]">
+        <h1 className="mt-1 text-3xl font-semibold tracking-tight text-white">
           Custom Practice
         </h1>
-        <p className="mt-1.5 text-sm text-[#858C82]">
+        <p className="mt-1.5 text-sm text-white/85">
           Focus on a single conversion pair or mix all 12 directions at your chosen difficulty.
         </p>
       </div>
 
       <div className="card-surface space-y-7 p-6 sm:p-8">
         {/* Mixed shortcut */}
-        <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[#E6EAE2] bg-[#F7F8F4] px-4 py-3.5">
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[#C1D1A0] bg-[#FFFFFF] px-4 py-3.5">
           <div className="flex items-center gap-3">
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#E8EDE3] text-[#596B50]">
+            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#CADBA5] text-[#1B5B0F]">
               <Shuffle className="h-4 w-4" />
             </span>
             <div>
-              <p className="text-sm font-medium text-[#252B25]">Mixed Conversions</p>
-              <p className="text-xs text-[#858C82]">
+              <p className="text-sm font-medium text-[#1A421F]">Mixed Conversions</p>
+              <p className="text-xs text-[#48741F]">
                 Randomly draw from all 12 conversion directions.
               </p>
             </div>
@@ -104,8 +104,8 @@ export function CustomPractice() {
             onClick={selectMixed}
             className={`rounded-full px-3.5 py-1.5 text-xs font-semibold transition ${
               from === 'mixed' && to === 'mixed'
-                ? 'bg-[#596B50] text-white'
-                : 'border border-[#E6EAE2] bg-white text-[#596B50] hover:bg-[#E8EDE3]'
+                ? 'bg-[#1B5B0F] text-white'
+                : 'border border-[#C1D1A0] bg-white text-[#1B5B0F] hover:bg-[#CADBA5]'
             }`}
           >
             {from === 'mixed' && to === 'mixed' ? 'Active' : 'Use Mixed'}
@@ -115,7 +115,7 @@ export function CustomPractice() {
         {/* Source & Target */}
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-[1fr_auto_1fr] sm:items-end">
           <label className="block space-y-2">
-            <span className="text-xs font-semibold uppercase tracking-[0.1em] text-[#858C82]">
+            <span className="text-xs font-semibold uppercase tracking-[0.1em] text-[#48741F]">
               Source Base
             </span>
             <select
@@ -125,7 +125,7 @@ export function CustomPractice() {
                   e.target.value === 'mixed' ? 'mixed' : (Number(e.target.value) as Base),
                 )
               }
-              className="w-full rounded-2xl border border-[#E6EAE2] bg-white py-3 pl-4 pr-9 text-sm font-medium text-[#252B25] focus:border-[#87977A] focus:outline-none focus:ring-4 focus:ring-[#87977A]/15"
+              className="w-full rounded-2xl border border-[#C1D1A0] bg-white py-3 pl-4 pr-9 text-sm font-medium text-[#1A421F] focus:border-[#6D9F62] focus:outline-none focus:ring-4 focus:ring-[#6D9F62]/15"
             >
               <option value="mixed">Mixed (All Bases)</option>
               {BASES.map((b) => (
@@ -136,12 +136,12 @@ export function CustomPractice() {
             </select>
           </label>
 
-          <div className="hidden h-11 w-11 items-center justify-center rounded-full bg-[#E8EDE3] text-[#596B50] sm:flex">
+          <div className="hidden h-11 w-11 items-center justify-center rounded-full bg-[#CADBA5] text-[#1B5B0F] sm:flex">
             <ArrowRight className="h-4 w-4" />
           </div>
 
           <label className="block space-y-2">
-            <span className="text-xs font-semibold uppercase tracking-[0.1em] text-[#858C82]">
+            <span className="text-xs font-semibold uppercase tracking-[0.1em] text-[#48741F]">
               Convert To
             </span>
             <select
@@ -151,7 +151,7 @@ export function CustomPractice() {
                   e.target.value === 'mixed' ? 'mixed' : (Number(e.target.value) as Base),
                 )
               }
-              className="w-full rounded-2xl border border-[#E6EAE2] bg-white py-3 pl-4 pr-9 text-sm font-medium text-[#252B25] focus:border-[#87977A] focus:outline-none focus:ring-4 focus:ring-[#87977A]/15"
+              className="w-full rounded-2xl border border-[#C1D1A0] bg-white py-3 pl-4 pr-9 text-sm font-medium text-[#1A421F] focus:border-[#6D9F62] focus:outline-none focus:ring-4 focus:ring-[#6D9F62]/15"
             >
               <option value="mixed">Mixed (All Bases)</option>
               {BASES.map((b) => (
@@ -165,7 +165,7 @@ export function CustomPractice() {
 
         {/* Difficulty */}
         <div className="space-y-2.5">
-          <span className="text-xs font-semibold uppercase tracking-[0.1em] text-[#858C82]">
+          <span className="text-xs font-semibold uppercase tracking-[0.1em] text-[#48741F]">
             Difficulty
           </span>
           <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-5">
@@ -178,8 +178,8 @@ export function CustomPractice() {
                   onClick={() => setDifficulty(level)}
                   className={`rounded-2xl border px-3 py-2.5 text-center text-sm font-medium transition ${
                     selected
-                      ? 'border-[#596B50] bg-[#596B50] text-white shadow-sm'
-                      : 'border-[#E6EAE2] bg-white text-[#252B25] hover:border-[#87977A]/50 hover:bg-[#F7F8F4]'
+                      ? 'border-[#1B5B0F] bg-[#1B5B0F] text-white shadow-sm'
+                      : 'border-[#C1D1A0] bg-white text-[#1A421F] hover:border-[#6D9F62]/50 hover:bg-[#FFFFFF]'
                   }`}
                 >
                   {level === 'mixed' ? 'Mixed' : DIFFICULTY_INFO[level].label}
@@ -187,7 +187,7 @@ export function CustomPractice() {
               );
             })}
           </div>
-          <p className="text-xs text-[#858C82]">
+          <p className="text-xs text-[#48741F]">
             {difficulty === 'mixed'
               ? 'Cycles through Easy, Medium, Hard, and Expert values.'
               : `${DIFFICULTY_INFO[difficulty].description} (${DIFFICULTY_INFO[difficulty].digitHint})`}
@@ -196,7 +196,7 @@ export function CustomPractice() {
 
         {/* Question Count */}
         <div className="space-y-2.5">
-          <span className="text-xs font-semibold uppercase tracking-[0.1em] text-[#858C82]">
+          <span className="text-xs font-semibold uppercase tracking-[0.1em] text-[#48741F]">
             Number of Questions
           </span>
           <div className="flex flex-wrap items-center gap-2">
@@ -212,8 +212,8 @@ export function CustomPractice() {
                   }}
                   className={`rounded-xl border px-4 py-2 font-mono text-sm font-medium transition tabular-nums ${
                     active
-                      ? 'border-[#596B50] bg-[#E8EDE3] text-[#252B25]'
-                      : 'border-[#E6EAE2] bg-white text-[#666E63] hover:bg-[#F7F8F4]'
+                      ? 'border-[#1B5B0F] bg-[#CADBA5] text-[#1A421F]'
+                      : 'border-[#C1D1A0] bg-white text-[#3B6A1C] hover:bg-[#FFFFFF]'
                   }`}
                 >
                   {n}
@@ -228,18 +228,18 @@ export function CustomPractice() {
               value={customCount}
               onChange={(e) => setCustomCount(e.target.value)}
               aria-label="Custom question count"
-              className="w-24 rounded-xl border border-[#E6EAE2] bg-white px-3 py-2 font-mono text-sm text-[#252B25] placeholder:font-sans placeholder:text-[#858C82] focus:border-[#87977A] focus:outline-none focus:ring-2 focus:ring-[#87977A]/15"
+              className="w-24 rounded-xl border border-[#C1D1A0] bg-white px-3 py-2 font-mono text-sm text-[#1A421F] placeholder:font-sans placeholder:text-[#48741F] focus:border-[#6D9F62] focus:outline-none focus:ring-2 focus:ring-[#6D9F62]/15"
             />
           </div>
         </div>
 
         {/* Adaptive Toggle */}
-        <div className="flex items-center justify-between gap-4 border-t border-[#E6EAE2] pt-5">
+        <div className="flex items-center justify-between gap-4 border-t border-[#C1D1A0] pt-5">
           <div className="flex items-center gap-3">
-            <Sparkles className="h-4.5 w-4.5 text-[#596B50]" />
+            <Sparkles className="h-4.5 w-4.5 text-[#1B5B0F]" />
             <div>
-              <p className="text-sm font-medium text-[#252B25]">Adaptive weakness weighting</p>
-              <p className="text-xs text-[#858C82]">
+              <p className="text-sm font-medium text-[#1A421F]">Adaptive weakness weighting</p>
+              <p className="text-xs text-[#48741F]">
                 Increases frequency of conversions where your accuracy is lower.
               </p>
             </div>
@@ -251,7 +251,7 @@ export function CustomPractice() {
             aria-checked={adaptive}
             onClick={() => setAdaptive((v) => !v)}
             className={`relative h-7 w-12 shrink-0 rounded-full transition-colors ${
-              adaptive ? 'bg-[#596B50]' : 'bg-[#D7DDD2]'
+              adaptive ? 'bg-[#1B5B0F]' : 'bg-[#C1D1A0]'
             }`}
           >
             <span

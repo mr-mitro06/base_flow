@@ -64,7 +64,7 @@ export const NUMBER_SYSTEM_BASICS: readonly NumberSystemGuide[] = [
     summary:
       'The most common shorthand for binary because 16 = 2⁴. Every hex digit represents exactly four binary bits (one nibble).',
     placeValues: '4096  256  16  1',
-    usedFor: 'CSS colors (#87977A), memory addresses, MAC addresses, and byte debugging.',
+    usedFor: 'CSS colors (#6D9F62), memory addresses, MAC addresses, and byte debugging.',
   },
 ];
 

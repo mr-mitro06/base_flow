@@ -65,10 +65,10 @@ export function Dashboard() {
         className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end"
       >
         <div>
-          <h1 className="text-3xl font-semibold tracking-tight text-[#252B25] sm:text-4xl">
+          <h1 className="text-3xl font-semibold tracking-tight text-white sm:text-4xl">
             {getGreeting()}
           </h1>
-          <p className="mt-1.5 text-sm text-[#858C82] sm:text-base">
+          <p className="mt-1.5 text-sm text-[#CADBA5] sm:text-base">
             Ready to master number systems? Understand the numbers. Master the conversions.
           </p>
         </div>
@@ -91,20 +91,20 @@ export function Dashboard() {
       >
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
           <div>
-            <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#858C82]">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#48741F]">
               Daily Progress
             </p>
             <div className="mt-2 flex items-baseline gap-2">
-              <span className="font-mono text-2xl font-semibold text-[#252B25] tabular-nums sm:text-3xl">
+              <span className="font-mono text-2xl font-semibold text-[#1A421F] tabular-nums sm:text-3xl">
                 {daily.completed} / {settings.dailyGoal}
               </span>
-              <span className="text-sm text-[#858C82]">Questions completed</span>
+              <span className="text-sm text-[#48741F]">Questions completed</span>
             </div>
           </div>
 
           <Link
             to="/practice"
-            className="inline-flex items-center gap-1.5 self-start rounded-full bg-[#E8EDE3] px-4 py-2 text-sm font-medium text-[#596B50] transition hover:bg-[#dce4d4] sm:self-auto"
+            className="inline-flex items-center gap-1.5 self-start rounded-full bg-[#CADBA5] px-4 py-2 text-sm font-medium text-[#1B5B0F] transition hover:bg-[#B6CA97] sm:self-auto"
           >
             Continue Practice
             <ArrowRight className="h-4 w-4" />
@@ -118,7 +118,7 @@ export function Dashboard() {
             height="lg"
             label="Daily practice progress"
           />
-          <div className="mt-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 text-xs text-[#858C82]">
+          <div className="mt-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 text-xs text-[#48741F]">
             <span>{dailyPct >= 100 ? 'Daily goal reached.' : `${dailyPct}% of today’s target`}</span>
             <span>
               {settings.adaptiveEnabled
@@ -131,7 +131,7 @@ export function Dashboard() {
 
       {/* Core Progress Metrics */}
       <section aria-label="Your progress">
-        <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#858C82]">
+        <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#CADBA5]">
           Your Progress
         </p>
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
@@ -166,10 +166,10 @@ export function Dashboard() {
       {/* Practice Modes */}
       <section aria-label="Practice modes">
         <div className="mb-3 flex items-center justify-between">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#858C82]">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#CADBA5]">
             Practice Modes
           </p>
-          <Link to="/custom" className="text-xs font-medium text-[#596B50] hover:underline">
+          <Link to="/custom" className="text-xs font-medium text-white/90 hover:text-white hover:underline">
             Configure custom session
           </Link>
         </div>
@@ -183,17 +183,17 @@ export function Dashboard() {
             >
               <Link
                 to={to}
-                className="card-surface group flex items-start gap-4 p-5 transition hover:-translate-y-0.5 hover:border-[#87977A]/40"
+                className="card-surface group flex items-start gap-4 p-5 transition hover:-translate-y-0.5 hover:border-[#6D9F62]/40"
               >
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-[#E8EDE3] text-[#596B50] transition group-hover:bg-[#596B50] group-hover:text-white">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-[#CADBA5] text-[#1B5B0F] transition group-hover:bg-[#1B5B0F] group-hover:text-white">
                   <Icon className="h-4.5 w-4.5" strokeWidth={1.85} />
                 </span>
                 <div className="min-w-0 flex-1">
                   <div className="flex items-center justify-between gap-2">
-                    <h2 className="text-[15px] font-semibold text-[#252B25]">{title}</h2>
-                    <ArrowRight className="h-4 w-4 text-[#858C82] transition group-hover:translate-x-0.5 group-hover:text-[#596B50]" />
+                    <h2 className="text-[15px] font-semibold text-[#1A421F]">{title}</h2>
+                    <ArrowRight className="h-4 w-4 text-[#48741F] transition group-hover:translate-x-0.5 group-hover:text-[#1B5B0F]" />
                   </div>
-                  <p className="mt-1 text-xs leading-relaxed text-[#858C82]">{description}</p>
+                  <p className="mt-1 text-xs leading-relaxed text-[#48741F]">{description}</p>
                 </div>
               </Link>
             </motion.div>
@@ -205,8 +205,8 @@ export function Dashboard() {
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-5">
         <section className="card-surface p-6 lg:col-span-2">
           <div className="flex items-center justify-between">
-            <h2 className="text-sm font-semibold text-[#252B25]">Difficulty Overview</h2>
-            <Link to="/custom" className="text-xs font-medium text-[#596B50] hover:underline">
+            <h2 className="text-sm font-semibold text-[#1A421F]">Difficulty Overview</h2>
+            <Link to="/custom" className="text-xs font-medium text-[#1B5B0F] hover:underline">
               Pick level
             </Link>
           </div>
@@ -221,9 +221,9 @@ export function Dashboard() {
                   <div className="flex items-center justify-between text-xs">
                     <div className="flex items-center gap-2">
                       <DifficultyBadge difficulty={diff} />
-                      <span className="text-[#858C82]">{info.digitHint}</span>
+                      <span className="text-[#48741F]">{info.digitHint}</span>
                     </div>
-                    <span className="font-mono font-medium text-[#252B25] tabular-nums">
+                    <span className="font-mono font-medium text-[#1A421F] tabular-nums">
                       {attempted > 0 ? `${acc}%` : '—'}
                     </span>
                   </div>
@@ -241,16 +241,16 @@ export function Dashboard() {
 
         <section className="card-surface p-6 lg:col-span-3">
           <div className="flex items-center justify-between">
-            <h2 className="text-sm font-semibold text-[#252B25]">Recent Activity</h2>
-            <Link to="/statistics" className="text-xs font-medium text-[#596B50] hover:underline">
+            <h2 className="text-sm font-semibold text-[#1A421F]">Recent Activity</h2>
+            <Link to="/statistics" className="text-xs font-medium text-[#1B5B0F] hover:underline">
               Full statistics
             </Link>
           </div>
 
           {recent.length === 0 ? (
-            <div className="mt-6 rounded-2xl border border-dashed border-[#E6EAE2] bg-[#F7F8F4] px-5 py-8 text-center">
-              <p className="text-sm font-medium text-[#252B25]">No practice history yet</p>
-              <p className="mt-1 text-xs text-[#858C82]">
+            <div className="mt-6 rounded-2xl border border-dashed border-[#C1D1A0] bg-[#FFFFFF] px-5 py-8 text-center">
+              <p className="text-sm font-medium text-[#1A421F]">No practice history yet</p>
+              <p className="mt-1 text-xs text-[#48741F]">
                 Start a Quick Practice session to see your conversions and accuracy here.
               </p>
               <Link
@@ -262,7 +262,7 @@ export function Dashboard() {
               </Link>
             </div>
           ) : (
-            <ul className="mt-4 divide-y divide-[#E6EAE2]/80">
+            <ul className="mt-4 divide-y divide-[#C1D1A0]/80">
               {recent.map((item) => (
                 <li
                   key={item.id}
@@ -270,20 +270,20 @@ export function Dashboard() {
                 >
                   <div className="flex min-w-0 items-center gap-3">
                     {item.isCorrect ? (
-                      <CheckCircle2 className="h-4.5 w-4.5 shrink-0 text-[#6D9B72]" />
+                      <CheckCircle2 className="h-4.5 w-4.5 shrink-0 text-[#63955A]" />
                     ) : (
                       <XCircle
                         className={`h-4.5 w-4.5 shrink-0 ${
-                          item.skipped ? 'text-[#858C82]' : 'text-[#D97979]'
+                          item.skipped ? 'text-[#48741F]' : 'text-[#587C25]'
                         }`}
                       />
                     )}
                     <div className="min-w-0">
-                      <p className="truncate font-mono text-xs font-medium text-[#252B25] sm:text-[13px]">
+                      <p className="truncate font-mono text-xs font-medium text-[#1A421F] sm:text-[13px]">
                         ({formatGroupedSource(item.source, item.from)})
                         <sub>{item.from}</sub> → {BASE_INFO[item.to].label}
                       </p>
-                      <p className="mt-0.5 text-[11px] text-[#858C82]">
+                      <p className="mt-0.5 text-[11px] text-[#48741F]">
                         {item.skipped ? 'Skipped' : item.isCorrect ? 'Correct' : 'Missed'} ·{' '}
                         {item.mode} · {formatRelativeTime(item.timestamp)}
                       </p>

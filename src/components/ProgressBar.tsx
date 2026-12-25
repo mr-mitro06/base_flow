@@ -2,16 +2,17 @@ import { motion } from 'framer-motion';
 
 interface ProgressBarProps {
   value: number; // 0 to 100
-  tone?: 'sage' | 'success' | 'error' | 'muted';
+  tone?: 'sage' | 'success' | 'error' | 'muted' | 'light';
   height?: 'sm' | 'md' | 'lg';
   label?: string;
 }
 
 const TONE_CLASS: Record<NonNullable<ProgressBarProps['tone']>, string> = {
-  sage: 'bg-[#87977A]',
-  success: 'bg-[#6D9B72]',
-  error: 'bg-[#D97979]',
-  muted: 'bg-[#C4CBBF]',
+  sage: 'bg-[#6D9F62]',
+  success: 'bg-[#63955A]',
+  error: 'bg-[#587C25]',
+  muted: 'bg-[#B6CA97]',
+  light: 'bg-[#FFFFFF]',
 };
 
 const HEIGHT_CLASS: Record<NonNullable<ProgressBarProps['height']>, string> = {
@@ -34,7 +35,7 @@ export function ProgressBar({
       aria-valuemin={0}
       aria-valuemax={100}
       aria-label={label}
-      className={`w-full overflow-hidden rounded-full bg-[#E8EDE3] ${HEIGHT_CLASS[height]}`}
+      className={`w-full overflow-hidden rounded-full ${tone === 'light' ? 'bg-white/25' : 'bg-[#CADBA5]'} ${HEIGHT_CLASS[height]}`}
     >
       <motion.div
         className={`h-full rounded-full ${TONE_CLASS[tone]}`}

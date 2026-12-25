@@ -1,10 +1,10 @@
 import type { Difficulty } from '../engine/difficulty.ts';
 
 const BADGE_STYLES: Record<Difficulty, string> = {
-  easy: 'bg-[#6D9B72]/12 text-[#4E7A53] border-[#6D9B72]/20',
-  medium: 'bg-[#87977A]/15 text-[#596B50] border-[#87977A]/25',
-  hard: 'bg-[#B48A5A]/14 text-[#7D5B34] border-[#B48A5A]/22',
-  expert: 'bg-[#D97979]/14 text-[#A44A4A] border-[#D97979]/24',
+  easy: 'bg-[#CADBA5]/55 text-[#2A6314] border-[#ABC190]',
+  medium: 'bg-[#98C584]/35 text-[#1B5612] border-[#78A86C]',
+  hard: 'bg-[#67842A]/20 text-[#1B5115] border-[#587C25]/45',
+  expert: 'bg-[#1A421F] text-[#CADBA5] border-[#1A421F]',
 };
 
 export function DifficultyBadge({ difficulty }: { difficulty: Difficulty }) {
